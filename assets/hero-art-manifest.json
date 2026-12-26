@@ -1,0 +1,17 @@
+{
+  "source_sha256": "4da6d4d5f12ccd2fc5fd11a5ae0a06cc0be352da5417d8374988dd021db6692c",
+  "renderer_sha256": "f5622a4a3f722a7507d7412a43d0b8cfb5965ffd4d78669989e0def35cc35dc0",
+  "painted_frames": 54,
+  "pigment_strokes": 104975,
+  "line_paths": 94,
+  "line_regions": 9,
+  "line_strokes_nonoverlapping": true,
+  "paint_regions": 9,
+  "base_color_frames": 13,
+  "underpaint_frames": 1,
+  "refinement_rounds": 3,
+  "complete_at_seconds": 9.0,
+  "line_stage_seconds": 3.15,
+  "paint_stage_seconds": 5.85,
+  "artwork_svg_bytes": 430676
+}

@@ -1,0 +1,59 @@
+name: Profile appearance
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Appearance
+        required: true
+        default: random
+        type: choice
+        options:
+          - random
+          - pixel-basic
+          - pixel-meme
+          - illustration-basic
+          - illustration-meme
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-appearance
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check source artwork
+        id: artwork
+        run: |
+          python3 -m py_compile tools/render-hero-art.py
+          echo "changed=$(python3 tools/render-hero-art.py --check-only)" >> "$GITHUB_OUTPUT"
+      - name: Regenerate drawing and painting
+        if: steps.artwork.outputs.changed == 'true'
+        run: |
+          python3 -m venv .hero-venv
+          .hero-venv/bin/python -m pip install --disable-pip-version-check numpy==2.2.6 Pillow==11.3.0 opencv-python-headless==4.12.0.88
+          .hero-venv/bin/python tools/render-hero-art.py
+          test "$(python3 tools/render-hero-art.py --check-only)" = "false"
+      - name: Render configured appearance
+        env:
+          MODE: ${{ inputs.mode || 'random' }}
+        run: python3 tools/compose-profile.py
+      - name: Upload preview for manual review
+        uses: actions/upload-artifact@v4
+        with:
+          name: profile-preview
+          path: |
+            README.md
+            assets/profile-v9-basic.svg
+            assets/profile-v9-meme.svg
+            assets/profile-v2-illustration-basic.svg
+            assets/profile-v2-illustration-meme.svg
+            assets/hero-v7-basic-base.svg
+            assets/hero-v6-meme-base.svg
+            assets/hero-art-manifest.json

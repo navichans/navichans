@@ -1,0 +1,13 @@
+{
+  "lineup": [
+    "gpt",
+    "claude",
+    "gemini",
+    "deepseek",
+    "grok"
+  ],
+  "appearance": "random",
+  "illustration_probability": 0.5,
+  "meme_probability": 0.35,
+  "meme_enabled": true
+}

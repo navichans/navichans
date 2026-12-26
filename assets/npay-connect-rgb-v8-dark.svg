@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="151" viewBox="0 0 900 151" role="img" aria-label="NPAY Connect RGB — Custom lighting effects for NPAY Connect."><title>NPAY Connect RGB — Custom lighting effects for NPAY Connect.</title><style>:root{--text:#e8e7ee;--muted:#b0b9c9;--sub:#8796a8;--line:#465365;--accent:#9caee8;--ink:#c9d4ec;--paper:#152030;--paper2:#233047;--shine:#38465e}text{fill:var(--text);font-family:Georgia,'Times New Roman',serif}.muted{fill:var(--muted)}.sub{fill:var(--sub)}.mono{font-family:Consolas,'SFMono-Regular',monospace;font-size:11px;letter-spacing:1.4px}.sans{font-family:Segoe UI,Arial,sans-serif}.kr{font-family:'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif}.accent{fill:var(--accent)}.frame{opacity:0;animation-duration:5s;animation-timing-function:step-end;animation-iteration-count:infinite;image-rendering:pixelated}.f0{opacity:1;animation-name:f0}.f1{animation-name:f1}.f2{animation-name:f2}.f3{animation-name:f3}@keyframes f0{0%,100%{opacity:1}14%,99%{opacity:0}}@keyframes f1{0%,100%{opacity:0}14%{opacity:1}25%{opacity:0}}@keyframes f2{0%,100%{opacity:0}25%{opacity:1}37%{opacity:0}}@keyframes f3{0%,100%{opacity:0}37%{opacity:1}}.twinkle{animation:twinkle 3.6s ease-in-out infinite}.trace{animation:trace 4s linear infinite}.glow{animation:glow 4s ease-in-out infinite}.scan{animation:scan 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.led{animation:led 4.8s linear infinite}.fade{animation:fade 1s ease-out both}@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}@keyframes trace{to{stroke-dashoffset:-30}}@keyframes glow{0%,100%{opacity:.6}50%{opacity:1}}@keyframes scan{0%,100%{transform:translateY(-14px);opacity:.35}50%{transform:translateY(14px);opacity:1}}@keyframes led{0%{opacity:.65}12%,40%{opacity:1}70%,100%{opacity:.65}}@keyframes fade{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.frame{opacity:0}.f0{opacity:1}}</style><g><text x="13" y="40" style="fill:var(--accent);font-family:Georgia;font-style:italic" font-size="16">ii.</text><text x="49" y="41" font-size="25" font-weight="400">NPAY Connect RGB</text><text x="49" y="71" font-size="15" class="kr muted">NPAY Connect RGB 조명 제어</text><text x="49" y="97" font-size="13" class="muted" font-style="italic">Custom lighting effects for NPAY Connect.</text><text x="49" y="129" font-size="10" class="mono sub">ANDROID / LED CONTROL</text><rect x="16" y="148" width="868" height=".7" fill="var(--line)" opacity=".62"/></g><path d="M321 35H690" fill="none" stroke="var(--line)" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity=".6" stroke-dasharray="1 6"/><g transform="translate(699 24) scale(1.16)"><defs>
+<linearGradient id="npay-shell" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#4d5969"/><stop offset="1" stop-color="#293548"/></linearGradient>
+<linearGradient id="npay-rail" x1="0" x2="1"><stop stop-color="#576475"/><stop offset=".72" stop-color="#3e4b5e"/><stop offset="1" stop-color="#263345"/></linearGradient>
+<linearGradient id="npay-rgb" x1="0" x2="1"><stop stop-color="#7cb2df"/><stop offset=".3" stop-color="#83d7d0"/><stop offset=".58" stop-color="#e2c68b"/><stop offset=".78" stop-color="#db91b5"/><stop offset="1" stop-color="#9f9fde"/></linearGradient>
+<linearGradient id="npay-screen" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#28455a"/><stop offset="1" stop-color="#192d40"/></linearGradient>
+<filter id="npay-glow" x="-60%" y="-20%" width="220%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+</defs>
+<!-- Original front silhouette: wide portrait body, extended side reader rail, long MSR slot and shorter IC slot. -->
+<rect x="44" y="2" width="70" height="98" rx="5" fill="#222c3a" stroke="#7890a5" stroke-width=".8"/>
+<rect x="45.3" y="3.3" width="57.5" height="95.4" rx="4" fill="url(#npay-shell)" stroke="#687c8f" stroke-width=".75"/>
+<path d="M103 3.5H109Q113 3.5 113 7V95Q113 98.5 109 98.5H103Z" fill="url(#npay-rail)" stroke="#77899b" stroke-width=".65"/>
+<path d="M103 8V93" stroke="#1c2938" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="50" y="12" width="47.4" height="78" rx="2.5" fill="url(#npay-screen)" stroke="#8199ad" stroke-width=".6"/>
+<rect x="66.5" y="7.1" width="12.5" height="2.1" rx="1.05" fill="#202c3b"/><circle cx="76.8" cy="8.15" r=".66" fill="#8194a7"/>
+<path d="M55 18H70M91 18h2" stroke="#a9bfd0" stroke-width=".85" stroke-linecap="round"/>
+<rect x="54" y="23" width="39.5" height="8.5" rx="2" fill="#203344" stroke="#577789" stroke-width=".55"/>
+<rect x="57" y="26" width="33.4" height="2.5" rx="1.25" fill="url(#npay-rgb)" class="glow"/>
+<rect x="54" y="34" width="39.5" height="8.5" rx="2" fill="#203344" stroke="#577789" stroke-width=".55"/>
+<path d="M57 38.3H89.8" stroke="#83d7d0" stroke-width="2.1" stroke-linecap="round"><animate attributeName="stroke" values="#83d7d0;#d997bd;#91a9e0;#83d7d0" dur="5.4s" repeatCount="indefinite"/></path>
+<circle cx="73.8" cy="60.5" r="12.8" fill="#223649" stroke="#607e94" stroke-width=".7"/>
+<circle cx="73.8" cy="60.5" r="9.3" fill="none" stroke="url(#npay-rgb)" stroke-width="5" stroke-linecap="round"/>
+<circle cx="80.2" cy="54.2" r="2.05" fill="#edc6d5" stroke="#f4edf0" stroke-width=".7"/>
+<path d="M56 79H90M56 84H90" stroke="#607b8c" stroke-width=".75" stroke-linecap="round"/>
+<path d="M56 79H82M56 84H67" stroke="#8dafd4" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="82" cy="79" r="1.25" fill="#adcbe4"/><circle cx="67" cy="84" r="1.25" fill="#85cfc8"/>
+<path d="M68 94H78" stroke="#a3b2c0" stroke-width=".7" stroke-linecap="round" opacity=".5"/>
+<rect x="106.9" y="5.5" width="3.4" height="45.5" rx="1.4" fill="#152333" stroke="#8392a2" stroke-width=".48"/>
+<rect x="106.9" y="57.5" width="3.4" height="30.4" rx="1.4" fill="#152333" stroke="#8392a2" stroke-width=".48"/>
+<g stroke-linecap="round">
+<path d="M108.6 11V47" stroke="#a0a5ef" stroke-width="3.5" filter="url(#npay-glow)" opacity=".8"/>
+<path d="M108.6 61V84" stroke="#83d7d0" stroke-width="3.3" filter="url(#npay-glow)" opacity=".8"/>
+<path d="M108.6 11V47" stroke="#d997bd" stroke-width="1.25"><animate attributeName="stroke" values="#d997bd;#9dabe8;#83d7d0;#d997bd" dur="5.4s" repeatCount="indefinite"/></path>
+<path d="M108.6 61V84" stroke="#83d7d0" stroke-width="1.25"><animate attributeName="stroke" values="#83d7d0;#e2c68b;#a5b6ed;#83d7d0" dur="5.4s" repeatCount="indefinite"/></path>
+</g>
+<path d="M118 20v15m0 26v12" stroke="#91b9cf" opacity=".4" stroke-width=".9" stroke-dasharray="1.6 3.2" class="glow"/></g><path d="M890 10.2Q891 12 892.8 13Q891 14 890 15.8Q889 14 887.2 13Q889 12 890 10.2Z" fill="var(--accent)" class="twinkle"/></svg>
