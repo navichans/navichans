@@ -2,8 +2,8 @@
 
 <!-- profile-appearance:start -->
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2-illustration-meme.svg">
- <img src="assets/profile-v2-illustration-meme.svg" alt="navichans — my little lab" width="100%">
+ <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v12-illustration-basic.svg">
+ <img src="assets/profile-v12-illustration-basic.svg" alt="navichans — my little lab" width="100%">
 </picture>
 <!-- profile-appearance:end -->
 
@@ -32,9 +32,9 @@
 </picture>
 
 <picture>
- <source media="(max-width: 600px)" srcset="assets/deepseek-chan-v9-narrow.svg">
- <source media="(prefers-color-scheme: dark)" srcset="assets/deepseek-chan-v9-dark.svg">
- <img src="assets/deepseek-chan-v9-light.svg" alt="DeepSeek-chan — 캐릭터 컴패니언" width="100%">
+ <source media="(max-width: 600px)" srcset="assets/deepseek-chan-v12-narrow.svg">
+ <source media="(prefers-color-scheme: dark)" srcset="assets/deepseek-chan-v12-dark.svg">
+ <img src="assets/deepseek-chan-v12-light.svg" alt="DeepSeek-chan — 캐릭터 컴패니언" width="100%">
 </picture>
 
 <picture>

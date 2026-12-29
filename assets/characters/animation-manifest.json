@@ -1,548 +1,61 @@
 {
-  "format": "nine characters × four styles/actions, separately authored pose drawings",
-  "frame_size": [
-    176,
-    224
-  ],
-  "source_frames": {
-    "basic": 12,
-    "meme": 14
-  },
-  "animation_method": "step-end display only; no optical flow, interpolation, morphing or crossfade. Four existing drawings used for smooth closing return, not counted as new.",
-  "dance_reference": {
-    "source_keyframes": 7,
-    "source_duration_ms": 630,
-    "actual_playback_ms": 660,
-    "pose": "same side only: screen-left raised curled fist; screen-right low; pelvis left of neck; dip key 2, spring key 3, small rise to key 7 then return",
-    "source": "user-provided reference GIF and manually traced original seven-frame joint coordinates"
-  },
-  "illustration_style": "Actual active DOT pet idle used as body proportion/linework reference, not reused character artwork.",
-  "characters": {
-    "gpt": {
-      "pixel-basic": {
-        "asset": "assets/characters/gpt-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 45,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/gpt-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 82,
-        "max_visible_height": 207,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/gpt-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 82,
-        "max_visible_height": 185,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/gpt-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 58,
-        "max_visible_height": 211,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+  "status": "temporary review candidate, basic only",
+  "assets": {
+    "gemini-illustration-basic-v12.svg": {
+      "svg": "gemini/illustration-basic/gemini-basic.svg",
+      "sha256": "2fd2c62ae2c081f03a69428f7306526351c81d54d03adc2cfe607a27c041ef6f",
+      "frames": 20,
+      "bytes": 622381,
+      "duration_ms": 2405,
+      "pixel_grid_checked": false
     },
-    "claude": {
-      "pixel-basic": {
-        "asset": "assets/characters/claude-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 63,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/claude-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 81,
-        "max_visible_height": 192,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/claude-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 82,
-        "max_visible_height": 188,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/claude-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 70,
-        "max_visible_height": 211,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+    "gemini-pixel-basic-v12.svg": {
+      "svg": "gemini/pixel-basic/gemini-pixel-basic.svg",
+      "sha256": "d96958610c6a80b15d440a27994deda8d13944d57cc234deb2cd151dcbf7135a",
+      "frames": 20,
+      "bytes": 77115,
+      "duration_ms": 2405,
+      "pixel_grid_checked": true
     },
-    "gemini": {
-      "pixel-basic": {
-        "asset": "assets/characters/gemini-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 20,
-        "loop_ms": 2970,
-        "max_half_width": 73,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/gemini-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 85,
-        "max_visible_height": 182,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/gemini-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 83,
-        "max_visible_height": 179,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/gemini-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2870,
-        "max_half_width": 77,
-        "max_visible_height": 213,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+    "gpt-illustration-basic-v12.svg": {
+      "svg": "gpt/illustration-basic/gpt-illustration-basic.svg",
+      "sha256": "fd8366141f09f679448376746d6212618bee5fbd9e016cdd156b700796b97e11",
+      "frames": 20,
+      "bytes": 548611,
+      "duration_ms": 2585,
+      "pixel_grid_checked": false
     },
-    "deepseek": {
-      "pixel-basic": {
-        "asset": "assets/characters/deepseek-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 11,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 56,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/deepseek-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 84,
-        "max_visible_height": 192,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/deepseek-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 83,
-        "max_visible_height": 198,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/deepseek-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 66,
-        "max_visible_height": 212,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+    "gpt-pixel-basic-v12.svg": {
+      "svg": "gpt/pixel-basic/gpt-pixel-basic.svg",
+      "sha256": "c02478f85672e6e51951f11cc2c91f4ee5c6a1b4dd9d3f1bcb88adec4eef3362",
+      "frames": 20,
+      "bytes": 71528,
+      "duration_ms": 2585,
+      "pixel_grid_checked": true
     },
-    "grok": {
-      "pixel-basic": {
-        "asset": "assets/characters/grok-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 60,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/grok-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 85,
-        "max_visible_height": 169,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/grok-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 83,
-        "max_visible_height": 181,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/grok-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 65,
-        "max_visible_height": 210,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+    "claude-illustration-basic-v12.svg": {
+      "svg": "claude/illustration-basic/claude-illustration-basic.svg",
+      "sha256": "c0577dca22471019f31bb2f33cb198b14cecc886ef5737063b0ea53a098daf83",
+      "frames": 20,
+      "bytes": 681478,
+      "duration_ms": 2700,
+      "pixel_grid_checked": false
     },
-    "qwen": {
-      "pixel-basic": {
-        "asset": "assets/characters/qwen-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 59,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/qwen-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 85,
-        "max_visible_height": 186,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/qwen-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 82,
-        "max_visible_height": 187,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/qwen-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 66,
-        "max_visible_height": 211,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+    "claude-pixel-basic-v12.svg": {
+      "svg": "claude/pixel-basic/claude-pixel-basic.svg",
+      "sha256": "ebec051764917b57b1ed0f59d43ec008f57b8db0a3644fbdd342f021647c9b39",
+      "frames": 20,
+      "bytes": 98091,
+      "duration_ms": 2700,
+      "pixel_grid_checked": true
     },
-    "kimi": {
-      "pixel-basic": {
-        "asset": "assets/characters/kimi-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 65,
-        "max_visible_height": 162,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/kimi-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 83,
-        "max_visible_height": 170,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/kimi-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 85,
-        "max_visible_height": 158,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/kimi-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 75,
-        "max_visible_height": 212,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
-    },
-    "glm": {
-      "pixel-basic": {
-        "asset": "assets/characters/glm-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 60,
-        "max_visible_height": 164,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/glm-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 83,
-        "max_visible_height": 166,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/glm-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 84,
-        "max_visible_height": 174,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/glm-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 70,
-        "max_visible_height": 213,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
-    },
-    "doubao": {
-      "pixel-basic": {
-        "asset": "assets/characters/doubao-basic-v9.svg",
-        "source": "v8 six original drawings plus six newly drawn intermediate poses",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 71,
-        "max_visible_height": 165,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      },
-      "pixel-meme": {
-        "asset": "assets/characters/doubao-meme-v9.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 85,
-        "max_visible_height": 161,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-meme": {
-        "asset": "assets/characters/doubao-illustration-meme-v2.svg",
-        "source": "7 key + 7 individually drawn neighboring poses, source rig 7-key one-sided bob",
-        "source_frames": 14,
-        "unique_frames": 14,
-        "timeline_steps": 18,
-        "loop_ms": 660,
-        "max_half_width": 85,
-        "max_visible_height": 168,
-        "atlas_size": [
-          2464,
-          224
-        ]
-      },
-      "illustration-basic": {
-        "asset": "assets/characters/doubao-illustration-basic-v2.svg",
-        "source": "12 newly drawn independent standing poses using active DOT pet idle as body proportion reference",
-        "source_frames": 12,
-        "unique_frames": 12,
-        "timeline_steps": 13,
-        "loop_ms": 2980,
-        "max_half_width": 81,
-        "max_visible_height": 212,
-        "atlas_size": [
-          2112,
-          224
-        ]
-      }
+    "deepseek-illustration-basic-v12.svg": {
+      "svg": "deepseek/illustration-basic/deepseek-illustration-basic.svg",
+      "sha256": "505ad4d31bac94dd80d1cc05799b3d7ef96b26f7cd8d9da06f691906a94cc8e5",
+      "frames": 20,
+      "bytes": 854168,
+      "duration_ms": 2740,
+      "pixel_grid_checked": false
     }
-  },
-  "qa": {
-    "notes": "Rejected alternating-arm dance sheets. Selected source-rig guided fourteen independent pose drawings per character; separate pixel basics preserve six earlier drawings and add six new middle drawings. Individual illustration basics have 12 new drawings with one item per character; source art scaled only once for each sequence.",
-    "selection": "scheduled single mode, no per-visit script"
   }
 }
